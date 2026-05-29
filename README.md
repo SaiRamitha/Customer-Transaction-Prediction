@@ -37,7 +37,7 @@ Target Variable:
 - Environment: VS Code, Jupyter Notebook
 - Version Control: Git & GitHub
 
-Customer-Transaction-Protection/
+Customer-Transaction-Prediction/
 │
 ├── data/
 │   └── train.csv
